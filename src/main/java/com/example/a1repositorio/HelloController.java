@@ -15,6 +15,6 @@ public class HelloController {
     @FXML
     protected void onGuardarClick() {
         String nombre = txtNombre.getText();
-        lblResultado.setText("Bienvenido al repositorio señor@, " + nombre);
+        lblResultado.setText("Bienvenido al repositorio estudiante, " + nombre);
     }
 }
